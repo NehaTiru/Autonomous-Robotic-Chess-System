@@ -97,4 +97,11 @@ data/yolo_datasets/chess_dataset/images/
 /catkin_ws/.catkin_tools/
 build/
 devel/
+logs/# Large binaries / demos
+bin/stockfish*
+documents/**/*.pptx
+documents/**/*.pdf
+documents/**/DEMO*/**/*
+documents/**/Final_Demo*/**/*
 logs/
+*.log
